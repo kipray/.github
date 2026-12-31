@@ -4,6 +4,10 @@
 
 [Download the complete repository as a ZIP](https://github.com/kipray/.github/archive/refs/heads/main.zip) and open the `assets` folder.
 
+## Name
+
+**Kipray** is pronounced **/ˈkɪpreɪ/** (*KIP-ray*) and written as a single capitalized word.
+
 ## Logo and wordmark
 
 A curved beam of light connects the **K** to the dot above the **i**. Use the full wordmark when introducing Kipray and the compact K where space is limited. Both have transparent backgrounds. Use the single-color versions for print and other surfaces that cannot reproduce gradients.
