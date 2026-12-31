@@ -28,9 +28,9 @@ Use the porcelain white avatar for GitHub and the graphite icon for desktop apps
 
 Both sets include 16, 24, 32, 48, 64, 96, 128, 180, 192, 256, 512 and 1024 px PNGs. The 16 px drawings simplify the beam for small displays.
 
-- **Web** — [SVG favicon](web/favicon.svg), [ICO favicon](web/favicon.ico) and [Apple touch icon](web/apple-touch-icon.png)
-- **macOS** — [App icon](desktop/kipray.icns), [rounded SVG source](desktop/kipray.svg) and [1024 px PNG](desktop/kipray.png)
-- **Windows** — [Multi-size ICO](desktop/kipray.ico)
+- **Web** — [Adaptive SVG favicon](web/favicon.svg) (light/dark via `prefers-color-scheme`), [rounded ICO favicon](web/favicon.ico) and [Apple touch icon](web/apple-touch-icon.png)
+- **macOS** — [App icon](desktop/kipray.icns), [squircle SVG source](desktop/kipray.svg) and [1024 px PNG](desktop/kipray.png)
+- **Windows** — [Multi-size ICO](desktop/kipray.ico) (full-bleed graphite)
 
 ## Banners and sharing
 
@@ -40,7 +40,7 @@ Both sets include 16, 24, 32, 48, 64, 96, 128, 180, 192, 256, 512 and 1024 px PN
 | GitHub social preview | 1280 × 640 | [SVG](social/github.svg) · [PNG](social/github.png) |
 | Open Graph | 1200 × 630 | [SVG](social/open-graph.svg) · [PNG](social/open-graph.png) |
 
-The profile banner keeps its original wordmark and aurora artwork. The sharing images pair the same aurora with the curved beam from the standalone wordmark. Each SVG uses paths for the lettering and editable text for the tagline.
+All three artworks pair the aurora background with the curved-beam wordmark. Every lettering and tagline glyph is outlined to paths so SVG renders identically across platforms.
 
 ## Glacier cyan and graphite
 
@@ -50,3 +50,11 @@ The profile banner keeps its original wordmark and aurora artwork. The sharing i
 | Dark | `#A296FF` → `#6C96FF` → `#4CC7F0` → `#74E1F3` | `#F5F7FA` | `#171A21` |
 
 [Download the palette as JSON](colors.json). The SVG sources define the gradient positions and opacity.
+
+## Regenerating derived assets
+
+SVG files are the source of truth. After editing any SVG, regenerate and losslessly optimize all PNG, ICO, and ICNS outputs on macOS with:
+
+```bash
+python3 scripts/build-assets.py
+```
