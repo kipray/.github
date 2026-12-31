@@ -1,0 +1,28 @@
+name: Bug report
+description: Show us how to reproduce a problem in a Kipray project.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use a small, sanitized example. Remove credentials, personal data, private paths, and proprietary code.
+        For security issues, follow the project's security policy or [report privately](https://github.com/kipray/.github/security/advisories/new).
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Where did you start and what did you do? For a broken page, include its URL.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the version or commit, operating system, and browser or runtime when relevant.
